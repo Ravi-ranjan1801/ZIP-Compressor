@@ -207,6 +207,8 @@ if (finalOutput == input)
 else
     cout << "FULL PIPELINE FAILED\n";
 
+    int* leak = new int[100]; 
+    FILE* f = fopen("test.txt", "w");
 
       freeTree(root);
     return 0;
